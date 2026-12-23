@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src data: blob: file:; font-src data: file:; frame-src blob:">
+<title>Layout editor</title>
+<style>
+*{box-sizing:border-box}
+body{font:15px/1.45 system-ui,sans-serif;margin:0;color:#172735;background:#f2f5f7}
+header{padding:14px clamp(16px,4vw,38px);background:#fcfdfe;border-bottom:1px solid #c4d0d9}
+h1{font-size:1.35rem;margin:0 0 8px} h2{font-size:1rem;margin:6px 0}
+button,select,input,textarea{font:inherit;color:inherit;border:1px solid #7b8d9c;background:white;border-radius:5px;padding:5px;max-width:100%}
+button{cursor:pointer} button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #2883a3;outline-offset:2px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+#layout{display:grid;grid-template-columns:250px minmax(310px,1fr) 260px;gap:17px;padding:16px}
+aside{background:#fff;padding:13px;border:1px solid #c4d0d9;align-self:start}
+#stack{list-style:none;margin:6px 0 12px;padding:0;max-height:46vh;overflow:auto}
+#stack button{width:100%;text-align:left;margin:2px 0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#stack button[aria-pressed=true]{background:#d9eff4;border-color:#23677c}
+#canvas{margin:auto;max-width:100%;position:relative;align-self:start;touch-action:none;line-height:0;box-shadow:0 6px 22px #141d3028}
+#canvas>svg{width:100%;height:auto;max-height:80vh}
+#canvas svg [data-object]{cursor:move}
+#details label{display:grid;grid-template-columns:1fr minmax(0,116px);align-items:center;gap:6px;margin-bottom:8px}
+#details textarea{width:100%;min-height:68px;resize:vertical}
+#details input[type=color]{width:100%;height:32px}
+.output{margin-top:8px}
+.small{font-size:.85rem;color:#3e4f5d}
+@media(max-width:860px){#layout{grid-template-columns:minmax(200px,1fr) minmax(200px,1fr)}#canvas{grid-column:1/-1;grid-row:1}#stack{max-height:32vh}}
+</style>
+<header>
+  <h1 id="heading">Layout editor</h1>
+  <div class="toolbar">
+    <label>Template <select id="preset" aria-label="Template"></select></label>
+    <button type="button" id="reset">Load fresh template</button>
+    <label>Open saved layout <input id="open" type="file" accept=".svg"></label>
+    <label><input id="guides" type="checkbox" checked> Guides</label>
+    <button type="button" id="undo" disabled>Undo</button>
+    <button type="button" id="redo" disabled>Redo</button>
+  </div>
+  <div class="toolbar output">
+    <label>Filename <input id="filename" value="design" size="16"></label>
+    <button type="button" id="saveSvg">Save editable SVG</button>
+    <button type="button" id="savePng">Export PNG</button>
+    <button type="button" id="savePdf">Export print PDF</button>
+    <output id="status" aria-live="polite"></output>
+  </div>
+</header>
+<main id="layout">
+  <aside aria-label="Layers">
+    <h2>Layers · front to back</h2>
+    <ul id="stack"></ul>
+    <div class="toolbar">
+      <button type="button" id="front">Move up</button>
+      <button type="button" id="back">Move down</button>
+      <button type="button" id="addText">Add text</button>
+      <button type="button" id="addBlock">Add shape</button>
+      <button type="button" id="addPhoto">Add image frame</button>
+      <button type="button" id="addMark">Add mark from SVG</button>
+      <input id="markFile" type="file" accept=".svg" hidden>
+      <button type="button" id="remove">Remove layer</button>
+    </div>
+  </aside>
+  <div id="canvas" aria-label="Layout canvas"></div>
+  <aside aria-label="Layer properties">
+    <h2 id="layerName">Layer properties</h2>
+    <div id="details"></div>
+  </aside>
+</main>
+<script src="layout-config.js"></script>
+<script src="layout.js"></script>
+</html>

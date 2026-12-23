@@ -1,0 +1,56 @@
+PROOF PROTOCOL
+The night market set
+
+1. SET THE VIEW
+
+In Chrome at 100% zoom, open proof.html. Use Open PNG. To practise, use fixtures/proof-calibration.png. It shows Sketch Club, 28 May, 14:00 to 15:00, Cedar Hall.
+
+Measure the on-screen bar with a ruler. Enter its actual length in Measured bar (mm). Set a Distance view width that fits the whole poster. If the tool asks for a smaller width, use it. Set the distance in metres to the width in mm divided by 99. Use 3 m at 297 mm or 1.50 m at 148.5 mm.
+
+Clear the floor and mark your viewing spot. Stand or sit there before starting. If working alone, use a keyboard or mouse you can reach from the spot. Otherwise use a smaller width and its matching distance, or ask a helper to start the test. Stay still during the look. Never walk backwards.
+
+2. TAKE FIVE-SECOND LOOKS IN ORDER
+
+Look | Width and position
+Distance | Calibrated width and matching distance
+6 cm | 60 mm, arm's length
+Greyscale and blur | 60 mm, same arm's length, 2.5 CSS px blur
+
+CSS px is a browser unit. Read the facts aloud while you see them. Repeat interrupted looks. Match zoom, distances, order, timing and scoring across tests. Score the final poster on the latest approved facts.
+
+3. RECORD EACH LOOK
+
+Give 1 for a correct reading while the poster is visible. Give 0 for a missing or partial fact, or one you only remembered. Note where you saw each fact or why you missed it. Example: “Place, 0. I read Cedar but missed Hall.”
+
+Poster | Zoom | Bar (mm) | Distance view width (mm) and distance (m) | Arm's length (cm) | Solo or helper | Viewer count
+       |      |          |                                            |                   |                |
+
+Look | Title | Full day and date with hours | Venue | Reading order
+Distance | | | |
+6 cm | | | |
+Greyscale and blur | | | |
+TOTAL /9 | | | |
+
+Optional viewers must be people you know who agree and have not seen the poster. Keep their scores separate. Leave their names out.
+
+4. COMPARE FOUR POSTERS
+
+Set the poster you picked for this round beside lineup-1.png, lineup-2.png and lineup-3.png in line_up. Their original venue is valid in both rounds.
+
+Score focus (first thing you notice), grouping (related details together) and fit (matches the brand). Use 0 for unclear, 1 for partly effective and 2 for clear and consistent.
+
+Poster | Focus | Grouping | Fit | Total /6 | One strength
+Yours (record version) | | | | |
+lineup-1 | | | | |
+lineup-2 | | | | |
+lineup-3 | | | | |
+
+5. DESIGN RECORD
+
+Poster | First cue | Second | Third | Size or position
+A | | | |
+B | | | |
+
+Choice | Test result | Gain | Loss | Reading problem
+
+       |             |      |      |

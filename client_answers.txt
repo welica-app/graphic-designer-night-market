@@ -1,0 +1,23 @@
+ANSWERS FROM THE MARKET ORGANISER
+
+Open after saving your questions. Keep your original table.
+
+Hello,
+
+Use these details wherever they differ from my draft.
+
+Title | Lantern Yard Night Market
+Day and date | Saturday 17 April 2027
+Hours | 18:00 to 22:00
+Venue | Mill Gate Court
+Price | $5
+Sponsor | Juniper Basket
+
+Show the day with the full date. To check the day, look at the column for 17 April in april_2027_calendar.pdf.
+
+The lantern photo is too small for a 210 mm print width. One inch is 25.4 mm, so 210 mm is about 8.27 inches. Divide 520 pixels by 8.27 inches to get about 63 pixels per inch (ppi). Enlarging the file adds no detail. A larger original from ASSETS.md may work.
+
+You can shorten the copy. Keep all six facts and add no new ones. Check the title against this table, letter by letter.
+
+Thank you,
+The market organiser

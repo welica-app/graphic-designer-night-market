@@ -1,0 +1,48 @@
+PRINTER SHEET
+The night market set
+
+1. PRINT SIZES
+
+Piece | Trim size (mm) | With 3 mm bleed (mm) | With Canva bleed (mm)
+A3 poster | 297 × 420 | 303 × 426 | 303.35 × 426.35
+Entry ticket | 148 × 70 | 154 × 76 | 154.35 × 76.35
+
+Trim is where the printer cuts. Bleed extends backgrounds and edge photos past trim to avoid white gaps. Keep text and marks at least 3 mm inside trim. Printing is optional.
+
+Keep the source design editable. For the phone post, use 1,080 × 1,350 px.
+
+layout.html: Export print PDF gives DeviceRGB at 360 pixels per inch (ppi). It includes the 3 mm bleed. Check it with Layout editor PDF inspection in proof.html.
+
+Affinity: check trim size, bleed and colour in Document Setup. In PDF Export, turn on Include bleed and check the colour setting. RGB or CMYK is fine.
+
+Canva: check trim size from Custom size and Show print bleed under File, Rulers and guides. In Download choose PDF, then Print. Check crop marks, bleed and the colour setting. Free RGB is fine. This practice accepts Canva's fixed 3.175 mm bleed. Crop marks may make the PDF page larger than the bleed area. For exact 3 mm bleed, use Affinity or layout.html.
+
+2. PHOTO RESOLUTION
+
+Once placed, a photo must reach 300 ppi on both axes. Across 303 mm, use at least 3,579 px. The 3,650 px street-food.jpg crop reaches 306 ppi across that width.
+
+Cover crop fills the frame and hides the edges. Divide photo pixels by frame inches on both axes. Divide mm by 25.4 for inches. Use the smaller ppi. If needed, shrink the frame or use a larger photo.
+
+Example | Width ppi | Height ppi | Result
+1,200 × 600 px in 100 × 50 mm | 304.8 | 304.8 | Pass
+
+3. REOPEN THE EXPORTS
+
+Reopen print PDFs in Chrome. Check the edges, white gaps, unwanted guides and artwork. For Affinity or Canva, compare the export's page size in PDF properties with the trim and bleed in your design. Record the colour setting from export. Use the saved design to check clearance. If you cannot verify a value, write HOLD and say what to check.
+
+Open the phone PNG in proof.html. Check for 1,080 × 1,350 px, readable text, matching style and no guides or stray margins. No bleed.
+
+Correct problems in the layout, then export and reopen the new file.
+
+4. FILE CHECK RECORD
+
+File | Page and trim or PNG size | Colour | Bleed | Safe guide | Required and actual clearance | Photo ppi | Lowest small text contrast and location | Current copy and readable sponsor names and marks
+A3 poster | | | | | | | |
+Entry ticket | | | | | | | |
+Phone post | | | | | | | |
+
+Record actual print clearance only if measured. Otherwise write “unmeasured”. Use N/A for print checks on the phone post. For any unresolved problem, write HOLD, the issue and who can settle it.
+
+Handover to organiser and printer
+Current filenames | First and final legibility scores | Approval still needed
+                  |                                  |

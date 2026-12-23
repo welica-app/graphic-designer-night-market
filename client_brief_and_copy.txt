@@ -1,0 +1,32 @@
+LANTERN YARD NIGHT MARKET
+Client brief and draft copy
+From the market organiser
+
+The organiser needs an A3 poster, a phone post and an entry ticket that look like one set. The market, organiser and sponsors are fictional. Copy is the text that goes on a design.
+
+DRAFT FROM THE ORGANISER
+
+"We are very happy to tell everyone that our town is going to have its first ever night market, and it is called the Lantern Yard Night Market. It will be on Friday 17 April 2027. We start at 18:00 and we close at 23:00, so please come and see us in the evening. The market is at Mill Gate Court. The entry price is $5. We would like to say thank you to our sponsor, Juniper Basket, and we want their name to be on everything. Please use the picture of the lanterns because we all like it very much. We hope to see you there!"
+
+EVENT SCHEDULE
+
+Event | Opens | Closes
+Lantern Yard Night Market | 18:00 | 22:00
+
+PICTURE NOTE
+
+Preferred photo | File | Original size (px) | Planned print width
+lanterns.jpg | assets/photos/lanterns.jpg | 520 × 360 | 210 mm
+
+OPTIONAL BACKGROUND COPY
+
+"When evening comes, the lanterns light up the market. Walk between the stalls, stop where you like, and enjoy the evening with friends or family."
+
+CLARIFICATION TABLE
+
+Issue | Evidence (exact words or numbers) | File and section | Question for the organiser
+      |                                  |                  |
+      |                                  |                  |
+      |                                  |                  |
+
+For the photo, include its pixel size and planned print width in the evidence.
